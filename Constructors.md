@@ -1,4 +1,3 @@
-# Constructors
 Generally, singletons don't have constructors like other classes, because they cannot take any arguments.
 You can work around this restriction by adding a method called "init()" (or else) and call it after the first instantiation.
 
