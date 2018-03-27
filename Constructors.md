@@ -19,4 +19,4 @@ $singleton = StorageProvider::getInstance();
 $singleton->init('mysql');
 ```
 
-When using this package you are able to add a __construct() method to your class. I decided to allow this, so you can trigger actions on object instantiation. Please keep in mind that your singleton constructor cannot have any arguments! Also, please keep the constructor ```protected``` to deny object instantiation via the ```new``` operator!
+When using this package you are able to add a __construct() method to your class. I decided to allow this, so you can trigger actions on object instantiation. Please keep in mind that your singleton constructor cannot have any arguments! Also, please keep the constructor ```protected``` to deny an accidental object instantiation via the ```new``` operator!
